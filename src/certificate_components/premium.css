@@ -1,0 +1,31 @@
+/* Component-specific premium styles */
+
+.cert-button {
+  @apply relative overflow-hidden transition-all duration-300 active:scale-95;
+}
+
+.cert-button-primary {
+  @apply bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-2xl shadow-xl shadow-blue-500/25;
+}
+
+.cert-button-glass {
+  @apply cg-glass hover:bg-white/10 text-white font-bold rounded-2xl border border-white/20;
+}
+
+.glow-on-hover:hover {
+  box-shadow: 0 0 20px rgba(0, 122, 255, 0.4);
+}
+
+.scroll-smooth {
+  scroll-behavior: smooth;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-premium {
+  animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
